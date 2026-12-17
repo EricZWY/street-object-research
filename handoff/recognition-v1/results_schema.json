@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "experiment",
+    "status",
+    "n_images",
+    "n_instances",
+    "headline",
+    "internal_metrics",
+    "stage_losses",
+    "runtime_seconds",
+    "peak_vram_mb",
+    "artifacts",
+    "failures"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "experiment": {
+      "enum": [
+        "exp1",
+        "exp2",
+        "exp3"
+      ]
+    },
+    "status": {
+      "enum": [
+        "done",
+        "failed",
+        "partial"
+      ]
+    },
+    "n_images": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "n_instances": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "headline": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "instance_recall_correct_category": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "top1_accuracy": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "unknown_recall_at_fixed_false_known": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "false_known_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "small_object_recall": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "instance_recall_correct_category",
+        "top1_accuracy",
+        "unknown_recall_at_fixed_false_known",
+        "false_known_rate",
+        "small_object_recall"
+      ]
+    },
+    "internal_metrics": {
+      "type": "object"
+    },
+    "stage_losses": {
+      "type": "object"
+    },
+    "runtime_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "peak_vram_mb": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "failures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

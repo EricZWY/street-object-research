@@ -1,0 +1,1 @@
+{"image_ids":[0,1,2,3,4,5],"pilot_images":2,"max_images":6,"quota":1000,"confidence":0.001,"iou":0.5,"dedup_iou":0.5,"budget_hours":4}

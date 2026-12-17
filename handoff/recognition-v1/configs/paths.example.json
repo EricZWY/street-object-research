@@ -1,0 +1,13 @@
+{
+  "model": "<model>",
+  "images": "<images>",
+  "panoptic": "<panoptic>",
+  "detector_manifest": "<detector_manifest>",
+  "coco": "<coco>",
+  "pred_a": "<pred_a>",
+  "pred_b": "<pred_b>",
+  "development_hidden": "<development_hidden>",
+  "vocabulary_all": "<vocabulary_all>",
+  "review": "<review>",
+  "output": "<output>"
+}

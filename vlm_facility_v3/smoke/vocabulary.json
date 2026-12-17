@@ -1,0 +1,146 @@
+{
+  "version": "facility-v2.0-20261124",
+  "classes": [
+    {
+      "id": "C01",
+      "name": "street_light",
+      "chinese": "路灯灯具",
+      "definition": "Street-light luminaire, not its bare support pole or traffic signal.",
+      "split": "seen",
+      "vistas_category_id": 0
+    },
+    {
+      "id": "C02",
+      "name": "junction_box",
+      "chinese": "接线箱/电气柜",
+      "definition": "Electrical connection/utility cabinet; not a mailbox or waste bin.",
+      "split": "seen",
+      "vistas_category_id": 1
+    },
+    {
+      "id": "C03",
+      "name": "trash_can",
+      "chinese": "垃圾桶",
+      "definition": "Container for discarded waste.",
+      "split": "seen",
+      "vistas_category_id": 2
+    },
+    {
+      "id": "C04",
+      "name": "fire_hydrant",
+      "chinese": "消防栓",
+      "definition": "Firefighting water outlet.",
+      "split": "seen",
+      "vistas_category_id": 3
+    },
+    {
+      "id": "C05",
+      "name": "manhole",
+      "chinese": "井盖",
+      "definition": "Cover of an underground access opening.",
+      "split": "seen",
+      "vistas_category_id": 4
+    },
+    {
+      "id": "C06",
+      "name": "catch_basin",
+      "chinese": "雨水口/排水格栅",
+      "definition": "Storm-water inlet or drainage grate; not an access cover.",
+      "split": "seen",
+      "vistas_category_id": 5
+    },
+    {
+      "id": "C07",
+      "name": "utility_pole",
+      "chinese": "公用线缆杆",
+      "definition": "Pole supporting utility cables; a bare lamp/traffic-sign pole is outside this class.",
+      "split": "seen",
+      "vistas_category_id": 6
+    },
+    {
+      "id": "C08",
+      "name": "store_sign",
+      "chinese": "店铺招牌",
+      "definition": "Sign identifying a store/business; not every readable word or arbitrary logo.",
+      "split": "seen",
+      "vistas_category_id": 7
+    },
+    {
+      "id": "C09",
+      "name": "cctv_camera",
+      "chinese": "监控摄像头",
+      "definition": "Surveillance camera; not a traffic light.",
+      "split": "novel",
+      "vistas_category_id": 8
+    },
+    {
+      "id": "C10",
+      "name": "bench",
+      "chinese": "长椅",
+      "definition": "Public seating bench.",
+      "split": "novel",
+      "vistas_category_id": 9
+    },
+    {
+      "id": "C11",
+      "name": "mailbox",
+      "chinese": "邮箱/邮筒",
+      "definition": "Postal collection or delivery box.",
+      "split": "novel",
+      "vistas_category_id": 10
+    },
+    {
+      "id": "C12",
+      "name": "bike_rack",
+      "chinese": "自行车架",
+      "definition": "Structure for parking/securing bicycles; not the bicycle itself.",
+      "split": "novel",
+      "vistas_category_id": 11
+    },
+    {
+      "id": "C13",
+      "name": "information_sign",
+      "chinese": "公共信息标志",
+      "definition": "Public information sign; this pilot excludes traffic-control/warning signs and shop signs. Taxonomy conflicts must be reviewed.",
+      "split": "novel",
+      "vistas_category_id": 12
+    }
+  ],
+  "allowed_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "U_OUT",
+    "U_UNCLEAR",
+    "N"
+  ],
+  "special": {
+    "U": "unknown, out of dictionary or insufficient evidence; retain",
+    "N": "confidently excluded target; reject"
+  },
+  "exclusions": [
+    "background texture",
+    "shadow",
+    "vegetation",
+    "building facade alone",
+    "person",
+    "animal",
+    "ordinary vehicle"
+  ],
+  "out_of_dictionary_keep_examples": [
+    "railing",
+    "traffic control sign",
+    "bare lighting pole",
+    "unknown attached facility"
+  ]
+}
